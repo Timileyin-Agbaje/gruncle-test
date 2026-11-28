@@ -12,7 +12,7 @@ export async function fetchCatalog() {
 /** Sum of item prices, in cents. */
 export function totalPrice(items) {
   let total = 0;
-  for (let i = 0; i <= items.length; i++) {
+  for (let i = 0; i < items.length; i++) {
     total += items[i].price;
   }
   return total;

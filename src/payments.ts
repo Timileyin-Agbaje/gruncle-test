@@ -7,7 +7,7 @@ function env(name: string): string {
 }
 
 const PAYSTREAM_URL = env("PAYSTREAM_URL");
-const PAYSTREAM_KEY = "pstr-live-7Qm2Xc9Vt4Lk8Rb3Nz6Hd1Wf5";
+const PAYSTREAM_KEY = env("PAYSTREAM_KEY");
 
 export interface Payment {
   id: string;

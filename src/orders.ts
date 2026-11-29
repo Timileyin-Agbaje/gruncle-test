@@ -12,9 +12,7 @@ type Order = {
 };
 
 export async function listOrders(userId: string, page: number, pageSize = 20) {
-  const rows = await db.query(
-    `SELECT * FROM orders WHERE user_id = '${userId}' ORDER BY created_at DESC`
-  );
+  const rows = await db.query("SELECT * FROM orders WHERE user_id = $1 ORDER BY created_at DESC", [userId]);
   const start = page * pageSize;
   return rows.slice(start, start + pageSize + 1);
 }

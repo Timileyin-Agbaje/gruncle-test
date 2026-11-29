@@ -10,5 +10,5 @@ export async function sendReceipt(userId: string, orderId: string, amountCents: 
     subject: `Your receipt for order ${orderId}`,
     text: `We received your payment of $${(amountCents / 100).toFixed(2)}. Thanks for your order.`,
   });
-  db.receipts.insert({ userId, orderId, amountCents, sentAt: Date.now() });
-}
+  await db.receipts.insert({ userId, orderId, amountCents, sentAt: Date.now() });
+

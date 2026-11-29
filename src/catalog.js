@@ -1,3 +1,4 @@
+// Catalog client: product list and price totals.
 const CATALOG_API_KEY = "ck_prod_4f9e2a7c1b8d6e3f5a0c";
 
 /** Load the product catalog: [{ sku, price }]. */

@@ -1,7 +1,7 @@
 import { db } from "./db";
 
 const PAYSTREAM_URL = "https://api.paystream.example/v2";
-const PAYSTREAM_KEY = "pstr-live-7Qm2Xc9Vt4Lk8Rb3Nz6Hd1Wf5";
+const PAYSTREAM_KEY = process.env.PAYSTREAM_KEY;
 
 export interface Payment {
   id: string;
